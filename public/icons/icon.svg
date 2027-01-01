@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Full bleed, with the drawing inside the central 80% that a maskable icon keeps. -->
+  <rect width="512" height="512" fill="#9a3f12" />
+  <g stroke="#f6dccd" stroke-width="10" stroke-linecap="round">
+    <path d="M156 156V376M223 156V376M289 156V376M356 156V376M156 229H356M156 303H356M156 376H356" />
+    <path d="M156 152H356" stroke="#fff" stroke-width="24" />
+  </g>
+  <g fill="#fff">
+    <circle cx="289" cy="193" r="27" />
+    <circle cx="223" cy="266" r="27" />
+    <circle cx="156" cy="340" r="27" />
+  </g>
+</svg>
